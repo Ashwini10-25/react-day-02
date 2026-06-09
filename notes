@@ -1,0 +1,38 @@
+    
+             ==========   how to make componant  ==============
+
+    ek folder ke ander ek folder bnaya fir us bnaye vale folder ke ander hamne or 3 folder bnaye 
+    ho jise componant kahte hai 
+
+    for example App ke ander header , data , footer 
+
+    then header ke componant  1. TopHeader
+                              2. middleHeader 
+                              3. Bottomheader
+    
+    same data and footer bhi 
+    
+    isame maine src me 3 folder bnaye hai 
+    1. = header.jsx
+    2. = data.jsx 
+    3. = footer.jsx
+
+    or un fonder ko app me import kiya hai 
+    then
+    file no. 1 me 3 file bnai hai jise file 1 me import kiya hai 
+
+    aise hi  data.jsx me 3 file bnai hai jise data.jsx me import kiya hai 
+
+
+    ===== most important ====
+
+    hamesha variable hai  uska first lettar capital hona chahiye
+    for example =>
+    App 
+
+    if 2 lettar hai to cemal case hona chahiye 
+    for example => 
+    TopHeader 
+
+    ========================================================================
+
